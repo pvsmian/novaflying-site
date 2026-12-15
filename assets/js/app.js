@@ -107,7 +107,6 @@ const pages = {
         <h1>Fly with us.</h1>
         <p class="lede">One well-loved Skylane, with costs split the friendly way.</p>
         <div class="cta"><a class="btn" href="#/join">How to join</a><a class="btn ghost" href="#/plane">Meet 7044S</a></div>
-        <p class="live-chip" id="live-chip"><span class="dot"></span><span>Checking where 7044S is…</span></p>
       </div>
       <div class="livery" aria-hidden="true"></div>
     </section>
@@ -191,8 +190,7 @@ const pages = {
   async plane() {
     const live = W.loadLive();
     main.innerHTML = `
-    <section class="page-h plane-h"><div class="wrap"><p class="eyebrow">The airplane</p><h1>N7044S, the Skylane.</h1>
-      <p class="live-chip" id="live-chip"><span class="dot"></span><span>Checking…</span></p></div><div class="livery" aria-hidden="true"></div></section>
+    <section class="page-h plane-h"><div class="wrap"><p class="eyebrow">The airplane</p><h1>N7044S, the Skylane.</h1></div><div class="livery" aria-hidden="true"></div></section>
     <section class="wrap two">
       <div>${editable('plane')}
         <figure class="wide-photo"><img src="assets/img/gallery/7044s-overhead.jpg" alt="N7044S flying overhead" loading="lazy"></figure>
