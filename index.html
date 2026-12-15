@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Northern Virginia Flying Club</title>
+  <meta name="description" content="A member-owned flying club at Manassas Regional (KHEF), sharing a 1976 Cessna 182P Skylane, N7044S.">
+  <meta name="theme-color" content="#0b4f3c">
+  <meta property="og:title" content="Northern Virginia Flying Club">
+  <meta property="og:description" content="One well-loved Skylane, a hangar full of pilots, costs split the friendly way. KHEF, Manassas VA.">
+  <meta property="og:image" content="assets/img/hero-takeoff.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F5F0E3'/%3E%3Cpath d='M6 44h30l14-22h8L42 50H6z' fill='%230E7A5A'/%3E%3Cpath d='M6 36h26l12-20h5L35 40H6z' fill='%23C9973F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#/" aria-label="Northern Virginia Flying Club home">
+        <svg class="mark" viewBox="0 0 96 40" aria-hidden="true">
+          <path d="M0 31h52l20-25h13L58 37H0z" fill="var(--green)"/>
+          <path d="M0 23h48l17-20h6L51 26H0z" fill="var(--gold)"/>
+        </svg>
+        <span class="brand-text"><b>NoVA</b><span>Flying Club</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#/club">Club</a>
+        <a href="#/plane">Plane</a>
+        <a href="#/gallery">Gallery</a>
+        <a href="#/join">Join</a>
+        <a href="#/crew" id="crew-link" class="crew">Crew login</a>
+      </nav>
+
+      <div class="top-tools">
+        <a id="live-ind" class="live-ind unk" href="#/plane" title="N7044S status" aria-label="N7044S status">
+          <span class="li-plane" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+          </span>
+          <span class="li-text"><b>7044S</b><span class="li-label">—</span></span>
+        </a>
+        <a id="fsp-link" class="fsp" href="https://app.flightschedulepro.com/" target="_blank" rel="noopener" title="Members: book the airplane in Flight Schedule Pro">
+          Book <span class="hide-sm">7044S</span> <span aria-hidden="true">↗</span>
+        </a>
+        <button class="burger" data-act="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="notam" class="notam" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <section class="wrap" style="padding:6rem 0"><p>Loading…</p></section>
+  </main>
+
+  <footer class="foot">
+    <div class="livery thin" aria-hidden="true"></div>
+    <div class="wrap foot-grid">
+      <div>
+        <p class="foot-brand">Northern Virginia Flying Club</p>
+        <p>A non-profit 501(c)(7) flying club.<br>Home of N7044S, a 1976 Cessna 182P Skylane.</p>
+        <p><a href="mailto:novaflyingclub@gmail.com">novaflyingclub@gmail.com</a> ·
+           <a href="https://www.youtube.com/channel/UCSllC1i50Y-nNxbTFO6yLaA" target="_blank" rel="noopener">YouTube</a></p>
+      </div>
+      <div>
+        <p class="foot-h">Home base</p>
+        <p><a href="https://www.aopa.org/destinations/airports/KHEF/details" target="_blank" rel="noopener">Manassas Regional · KHEF</a><br>
+           10600 Harry J Parrish Blvd<br>Manassas, VA 20110</p>
+      </div>
+      <div>
+        <p class="foot-h">Frequencies</p>
+        <p class="mono">TWR 133.1 · GND 121.8<br>ATIS 125.175<br>AWOS ☎ 703-361-6160</p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <p>© <span id="year"></span> Northern Virginia Flying Club · Weather & traffic data are for fun and situational awareness — get an official briefing before you fly.</p>
+      <p class="squawk">Squawk 1200 and keep the shiny side up.</p>
+    </div>
+  </footer>
+
+  <dialog id="editor" class="dlg">
+    <form method="dialog" class="dlg-inner" onsubmit="return false">
+      <header class="dlg-h"><h2 id="ed-title">Edit</h2><button type="button" class="x" data-act="ed-cancel" aria-label="Close">×</button></header>
+      <div class="ed-grid">
+        <label class="field"><span>Text <small>(**bold**, *italic*, [link](https://…), "- " bullets, "## " headings)</small></span>
+          <textarea id="ed-text" rows="16" spellcheck="true"></textarea></label>
+        <div><p class="mini">Preview</p><div id="ed-preview" class="prose preview"></div></div>
+      </div>
+      <footer class="dlg-f"><span class="mini" id="ed-msg"></span>
+        <button type="button" class="btn ghost" data-act="ed-cancel">Cancel</button>
+        <button type="button" class="btn" id="ed-save" data-act="ed-save">Save</button></footer>
+    </form>
+  </dialog>
+
+  <dialog id="lightbox" class="lb">
+    <button class="x" data-act="lb-close" aria-label="Close">×</button>
+    <button class="lb-nav prev" data-act="lb-prev" aria-label="Previous">‹</button>
+    <figure><img id="lb-img" alt="" referrerpolicy="no-referrer"><figcaption id="lb-cap"></figcaption></figure>
+    <button class="lb-nav next" data-act="lb-next" aria-label="Next">›</button>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
