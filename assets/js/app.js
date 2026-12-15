@@ -105,7 +105,7 @@ const pages = {
       <div class="hero-inner wrap">
         <p class="eyebrow">Manassas · ${CONFIG.AIRPORT.id} · est. by pilots, for pilots</p>
         <h1>Fly with us.</h1>
-        <p class="lede">One well-loved Skylane, a hangar full of pilots, and costs split the friendly way.</p>
+        <p class="lede">One well-loved Skylane, with costs split the friendly way.</p>
         <div class="cta"><a class="btn" href="#/join">How to join</a><a class="btn ghost" href="#/plane">Meet 7044S</a></div>
         <p class="live-chip" id="live-chip"><span class="dot"></span><span>Checking where 7044S is…</span></p>
       </div>
