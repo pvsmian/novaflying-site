@@ -401,3 +401,9 @@ hr { border: 0; border-top: 1px dashed rgba(29,42,51,.2); margin: 1rem 0; }
 .pods a:hover b { color: var(--green); }
 .pods a span { font-family: var(--mono); font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; opacity: .65; margin-top: .1rem; }
 .pods p { margin: .2rem 0 0; font-size: .9rem; line-height: 1.4; }
+
+/* Footer frequencies: LiveATC links */
+.foot .freq-links a { color: #dfe6e8; text-decoration: underline dotted rgba(236,211,160,.6); text-underline-offset: 3px; }
+.foot .freq-links a:hover { color: var(--gold-light); }
+.foot .freq-note { font-family: var(--body, inherit); font-size: .72rem; color: #aab6ba; }
+.freqs b a { color: inherit; text-decoration: underline dotted var(--gold); text-underline-offset: 3px; }
