@@ -462,13 +462,19 @@ export function jokeCard() {
   </article>`;
 }
 
-export function phoneticCard() {
+const PODCASTS = [
+  { name: 'AOPA Never Again', by: 'AOPA', blurb: 'Real pilots, real close calls, told in their own words.', url: 'https://aopa.org/news-and-media/podcasts/podcasts/never-again' },
+  { name: 'I Learned About Flying From That', by: 'FLYING Magazine', blurb: 'The classic column, now in your ears.', url: 'https://www.flyingmag.com/ilafft-podcast/' },
+  { name: 'Opposing Bases', by: 'Air Traffic Talk', blurb: 'Two controllers who are also pilots, on both sides of the mic.', url: 'https://opposingbases.com/' },
+];
+
+export function podcastsCard() {
   return `
   <article class="card">
-    <header class="card-h"><span class="tag">Say it like ATC</span></header>
-    <label class="field"><span>Type your name or tail number</span>
-      <input id="phon-in" maxlength="24" value="N7044S" autocomplete="off"></label>
-    <p class="phon-out" id="phon-out">${toPhonetic('N7044S')}</p>
+    <header class="card-h"><span class="tag">Our fav podcasts</span></header>
+    <ul class="pods">${PODCASTS.map(p => `
+      <li><a href="${p.url}" target="_blank" rel="noopener"><b>${p.name}</b><span>${p.by}</span></a><p>${p.blurb}</p></li>`).join('')}
+    </ul>
   </article>`;
 }
 

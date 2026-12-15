@@ -141,7 +141,7 @@ const pages = {
       <header class="sec-h"><h2>Hangar talk</h2></header>
       <div class="grid g3">
         <div id="joke">${W.jokeCard()}</div>
-        ${W.phoneticCard()}
+        ${W.podcastsCard()}
         <article class="card cta-card">
           <header class="card-h"><span class="tag">Inside the DC SFRA</span></header>
           <p>${CONFIG.AIRPORT.id} sits inside the Washington DC Special Flight Rules Area. File, squawk, talk — and keep your SFRA training current.</p>
