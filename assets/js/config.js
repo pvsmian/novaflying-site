@@ -23,6 +23,7 @@ export const CONFIG = {
       { ids: ['16R', '34L'], hdg: 151, len: 3715 },
     ],
     freqs: { Tower: '133.1', Ground: '121.8', ATIS: '125.175' },
+    liveatc: { Tower: 'khef', Ground: 'khef', ATIS: 'khef2_atis' },   // LiveATC.net stream names
     awosPhone: '703-361-6160',
   },
 

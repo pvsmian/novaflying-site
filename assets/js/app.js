@@ -182,7 +182,7 @@ const pages = {
       <div>${editable('membership')}</div>
       <aside class="side"><div class="card"><header class="card-h"><span class="tag">Home base</span></header>
         <p><b>${CONFIG.AIRPORT.name} (${CONFIG.AIRPORT.id})</b><br>${CONFIG.AIRPORT.address}</p>
-        <ul class="freqs">${Object.entries(CONFIG.AIRPORT.freqs).map(([k, v]) => `<li><span>${k}</span><b>${v}</b></li>`).join('')}<li><span>AWOS phone</span><b>${CONFIG.AIRPORT.awosPhone}</b></li></ul>
+        <ul class="freqs">${Object.entries(CONFIG.AIRPORT.freqs).map(([k, v]) => { const m = (CONFIG.AIRPORT.liveatc || {})[k]; return `<li><span>${k}</span><b>${m ? `<a href="https://www.liveatc.net/hlisten.php?mount=${m}&icao=khef" target="_blank" rel="noopener" title="Listen live on LiveATC">${v} 🎧</a>` : v}</b></li>`; }).join('')}<li><span>AWOS phone</span><b><a href="tel:+1${CONFIG.AIRPORT.awosPhone.replace(/\D/g, '')}">${CONFIG.AIRPORT.awosPhone}</a></b></li></ul>
         <p><a class="btn small" href="#/join">Interested? Start here</a></p></div></aside>
     </div></section>`;
   },
