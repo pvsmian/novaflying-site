@@ -421,9 +421,9 @@ export async function mountFlightMap(el, flights, current, live) {
   let L;
   try { L = await loadLeaflet(); } catch (e) { el.innerHTML = '<p class="note">Map couldn\'t load.</p>'; return null; }
   const map = L.map(el, { scrollWheelZoom: false, attributionControl: true }).setView([A.lat, A.lon], 9);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    maxZoom: 15, subdomains: 'abcd',
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 15,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
   }).addTo(map);
   // DC SFRA ring (30 nm around DCA) for context
   L.circle([38.8521, -77.0377], { radius: 30 * 1852, color: '#c9973f', weight: 1.5, dashArray: '6 6', fill: false, interactive: false }).addTo(map);
