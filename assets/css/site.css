@@ -407,3 +407,7 @@ hr { border: 0; border-top: 1px dashed rgba(29,42,51,.2); margin: 1rem 0; }
 .foot .freq-links a:hover { color: var(--gold-light); }
 .foot .freq-note { font-family: var(--body, inherit); font-size: .72rem; color: #aab6ba; }
 .freqs b a { color: inherit; text-decoration: underline dotted var(--gold); text-underline-offset: 3px; }
+
+/* Hangar talk: joke card fills its grid cell so all three cards match height */
+.fun #joke { display: flex; }
+.fun #joke > .card { flex: 1; }
