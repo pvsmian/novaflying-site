@@ -2,7 +2,7 @@
 export const CONFIG = {
   // Paste the Google Apps Script web-app URL here (ends in /exec).
   // Leave empty to run the site in "preview mode" with sample data.
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxwbWgqaSHwgXrs9Q6Kp9YGcFsUNzTw4V5ozQAXvtKNHYESNoemBTuV8FHVQ9VSfqmv0g/exec',
 
   CLUB: 'Northern Virginia Flying Club',
   SHORT: 'NoVA Flying Club',
