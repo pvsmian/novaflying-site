@@ -32,10 +32,11 @@ Extended-range tanks mean **75 usable gallons**, so long cross-countries are ver
   join: `## Before-joining checklist
 - **Private Pilot certificate or higher.** We don't offer primary instruction.
 - **DC SFRA training.** KHEF sits inside the Washington DC Special Flight Rules Area, so the FAA's free SFRA course is required.
-- **High-performance endorsement.** The Skylane has 230 hp; the club checkout covers the endorsement if you don't have it yet.
-- **A club checkout** with one of our instructors.
+- **High-performance endorsement.** The Skylane has 230 hp. If you don't have the endorsement yet, you can get it during your club checkout.
 
-Send us a note and tell us a little about your flying. We'll get back to you about openings and the waitlist.`,
+Send us a note at [novaflyingclub@gmail.com](mailto:novaflyingclub@gmail.com?subject=Joining%20the%20club) and tell us a little about your flying. We'll get back to you about openings and the waitlist.
+
+Once you've joined, you'll do a club checkout in 7044S with one of our instructors.`,
 
   memberNews: `## Welcome aboard
 This is the member bulletin. Editors can post updates here: maintenance status, fly-outs, safety meeting dates, squawks to watch for.`,
